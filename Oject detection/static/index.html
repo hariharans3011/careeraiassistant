@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareerNova AI — Intelligent Career Preparation Platform</title>
+  <script src="/static/vendor/tailwindcss.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            navy: '#080B2B',
+            indigoDark: '#15134A',
+            electricBlue: '#3025B8',
+            vibrantPurple: '#7138E8',
+            accentPink: '#F052B5',
+            accentViolet: '#B44DFA',
+            lavender: '#C5C4E8',
+          },
+          fontFamily: {
+            sans: ['Inter', 'Segoe UI', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          boxShadow: {
+            glow: '0 0 30px rgba(113, 56, 232, 0.28)',
+            pinkGlow: '0 0 28px rgba(240, 82, 181, 0.30)',
+            card: '0 16px 40px rgba(4, 6, 24, 0.55)',
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body class="bg-navy text-white antialiased selection:bg-accentPink/30 selection:text-white">
+  <div id="root"></div>
+
+  <script src="/static/vendor/react.production.min.js"></script>
+  <script src="/static/vendor/react-dom.production.min.js"></script>
+  <script src="/static/vendor/babel.min.js"></script>
+  <script src="/static/js/api.js"></script>
+  <script type="text/babel" src="/static/js/components.jsx"></script>
+  <script type="text/babel" src="/static/js/features.jsx"></script>
+  <script type="text/babel" src="/static/js/pages.jsx"></script>
+  <script type="text/babel" src="/static/js/app.jsx"></script>
+</body>
+</html>
